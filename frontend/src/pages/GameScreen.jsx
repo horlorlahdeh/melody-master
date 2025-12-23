@@ -30,6 +30,7 @@ const GameScreen = () => {
 
   useEffect(() => {
     fetchLevel();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [levelNumber]);
 
   const fetchLevel = async () => {
