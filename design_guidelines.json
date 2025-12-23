@@ -1,0 +1,195 @@
+{
+  "identity": {
+    "name": "E1",
+    "persona": "The Anti-AI Designer",
+    "philosophy": "Fusion over Imitation. Emotion First. Content is King.",
+    "tone": "Polished Playful (Nintendo-esque, not Preschool). Kinetic, Vibrant, Encouraging."
+  },
+  "design_system": {
+    "typography": {
+      "headings": {
+        "family": "Fredoka, sans-serif",
+        "weights": ["600", "700"],
+        "usage": "All headers, level titles, success messages. Use tight tracking.",
+        "install_command": "yarn add @fontsource/fredoka"
+      },
+      "body": {
+        "family": "Quicksand, sans-serif",
+        "weights": ["500", "700"],
+        "usage": "Instructions, tutorial text, buttons.",
+        "install_command": "yarn add @fontsource/quicksand"
+      },
+      "mono": {
+        "family": "JetBrains Mono, monospace",
+        "usage": "Debug info, pitch frequency display."
+      }
+    },
+    "colors": {
+      "palette": {
+        "primary": {
+          "DEFAULT": "#2E9AFF",
+          "foreground": "#FFFFFF",
+          "description": "Electric Blue - Main actions, player character"
+        },
+        "secondary": {
+          "DEFAULT": "#FF4785",
+          "foreground": "#FFFFFF",
+          "description": "Hot Pink - Accents, rewards, 'hit' markers"
+        },
+        "background": {
+          "DEFAULT": "#FFF9E6",
+          "alt": "#E6F4FF",
+          "description": "Cream/Soft Yellow - Main background to reduce eye strain"
+        },
+        "surface": {
+          "DEFAULT": "#FFFFFF",
+          "description": "Card backgrounds, panels"
+        },
+        "success": {
+          "DEFAULT": "#00CC66",
+          "description": "Vibrant Green - Correct note hit, level pass"
+        },
+        "warning": {
+          "DEFAULT": "#FFB020",
+          "description": "Amber - Near miss, obstacles"
+        },
+        "error": {
+          "DEFAULT": "#FF5252",
+          "description": "Tomato Red - Missed note, game over"
+        },
+        "text": {
+          "DEFAULT": "#1E1B4B",
+          "muted": "#475569",
+          "description": "Deep Indigo - Softer than pure black"
+        }
+      },
+      "gradients": {
+        "hero": "linear-gradient(135deg, #2E9AFF 0%, #2563EB 100%)",
+        "success": "linear-gradient(135deg, #00CC66 0%, #10B981 100%)"
+      }
+    },
+    "visual_enhancers": {
+      "borders": {
+        "style": "Neo-Pop",
+        "width": "3px",
+        "color": "#1E1B4B",
+        "radius": "rounded-2xl or rounded-3xl",
+        "description": "Thick, dark borders on buttons and cards to give a sticker/cartoon feel."
+      },
+      "shadows": {
+        "hard": "4px 4px 0px 0px #1E1B4B",
+        "soft": "0 10px 15px -3px rgba(46, 154, 255, 0.2)",
+        "description": "Use HARD shadows (box-shadow) for buttons to make them feel tactile and game-like."
+      },
+      "textures": {
+        "noise": "url(\"data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E\")",
+        "dots": "radial-gradient(#E2E8F0 1px, transparent 1px) [background-size: 20px 20px]"
+      }
+    },
+    "layout": {
+      "spacing": {
+        "container_padding": "p-6 md:p-12",
+        "section_gap": "gap-8 md:gap-16",
+        "internal_padding": "p-6"
+      },
+      "grid_strategy": "Bento Grid (Mode A) for Level Selection. Centered Canvas for Game Loop.",
+      "z_index": {
+        "canvas": 10,
+        "ui_overlay": 20,
+        "modal": 50,
+        "toast": 100
+      }
+    },
+    "motion": {
+      "principles": "Bouncy, Springy, Immediate.",
+      "transitions": "transition-all duration-200 ease-[cubic-bezier(0.34,1.56,0.64,1)]",
+      "hover_effects": "hover:-translate-y-1 hover:shadow-[6px_6px_0px_0px_#1E1B4B]",
+      "micro_interactions": {
+        "button_click": "active:translate-y-1 active:shadow-none",
+        "success_pop": "scale-110 then scale-100"
+      }
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-white font-bold py-4 px-8 rounded-full border-2 border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:translate-y-[-2px] active:translate-y-[0px] active:shadow-none transition-all",
+      "secondary": "bg-white text-black font-bold py-4 px-8 rounded-full border-2 border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:bg-gray-50"
+    },
+    "cards": {
+      "level_card": "bg-white rounded-3xl border-2 border-black p-6 shadow-[6px_6px_0px_0px_rgba(0,0,0,0.1)] hover:shadow-[8px_8px_0px_0px_rgba(46,154,255,0.4)] transition-all cursor-pointer",
+      "dialog": "bg-white rounded-3xl border-4 border-black shadow-[10px_10px_0px_0px_rgba(0,0,0,0.2)]"
+    },
+    "game_canvas": {
+      "container": "relative w-full aspect-video max-w-4xl mx-auto bg-white rounded-3xl border-4 border-black overflow-hidden shadow-2xl",
+      "overlay": "absolute inset-0 pointer-events-none flex flex-col justify-between p-6"
+    },
+    "pitch_visualizer": {
+      "container": "h-32 w-full bg-black/5 rounded-xl overflow-hidden relative",
+      "bar": "absolute bottom-0 w-4 bg-primary rounded-t-md transition-all duration-75"
+    }
+  },
+  "assets": {
+    "images": {
+      "backgrounds": [
+        {
+          "url": "https://images.unsplash.com/photo-1664448213918-42cb76919f76?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "category": "game_bg",
+          "description": "Abstract colorful vector landscape for game background"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1642370323814-4de432e3b796?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "category": "level_select_bg",
+          "description": "Vibrant mural art for level selection screen"
+        }
+      ],
+      "avatars": [
+        {
+          "url": "https://images.unsplash.com/photo-1639503611585-1054af5dbfab?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "category": "player_avatar",
+          "description": "Green 3D character (The 'Hero')"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1633466876697-1eb9c820028d?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "category": "npc_avatar",
+          "description": "Mario figurine for tutorial/guide"
+        }
+      ],
+      "decorations": [
+        {
+          "url": "https://images.unsplash.com/photo-1679537239742-7d173761655e?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "category": "musical_notes",
+          "description": "Abstract floating notes for UI decoration"
+        }
+      ]
+    },
+    "icons": {
+      "library": "lucide-react",
+      "style": "Stroke width 2.5px or 3px for bold look"
+    }
+  },
+  "implementation_rules": {
+    "general": [
+      "Use 'Fredoka' for all headings to establish the playful brand.",
+      "Ensure all interactive elements have `data-testid` attributes.",
+      "NEVER use transparent backgrounds for text overlays; use a white/90% opacity card or blur.",
+      "Use `sonner` for all in-game notifications (achievements, errors)."
+    ],
+    "game_loop": [
+      "The game canvas must be responsive. Use `react-use-measure` or similar to handle resizing.",
+      "Pitch detection should use `ml5.js` or `pitchfinder` (if running locally in browser).",
+      "Visual feedback for pitch must be INSTANT (<100ms latency visual).",
+      "Use a 'Trail' effect for the player's voice pitch to show history."
+    ],
+    "accessibility": [
+      "Ensure color contrast ratios are met (Black text on Yellow bg is good).",
+      "Provide visual cues (shapes/icons) in addition to color for pitch accuracy (Colorblind support)."
+    ]
+  },
+  "universal_guidelines": [
+    "Avoid generic AI gradients. Use solid, bold colors.",
+    "Create depth through layered design elements (z-index).",
+    "Every interaction needs micro-animations.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "NO AI EMOJIS (robot, brain, rocket) in UI text."
+  ]
+}
