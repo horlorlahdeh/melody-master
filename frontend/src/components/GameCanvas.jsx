@@ -208,6 +208,7 @@ const GameCanvas = ({
         cancelAnimationFrame(animationFrameRef.current);
       }
     };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [level, currentFrequency, currentPitch, playerY, playerX, completedObstacles]);
 
   return (
