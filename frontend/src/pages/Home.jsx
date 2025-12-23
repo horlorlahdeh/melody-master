@@ -158,30 +158,32 @@ const Home = () => {
             <DialogTitle className="text-3xl font-bold text-[#1E1B4B] mb-4">
               How to Play
             </DialogTitle>
-            <DialogDescription className="text-[#1E1B4B] text-base space-y-4">
-              <div className="bg-[#E6F4FF] p-4 rounded-2xl border-2 border-[#2E9AFF]">
-                <h4 className="font-bold text-lg mb-2 text-[#1E1B4B]">🎤 Use Your Voice</h4>
-                <p>Allow microphone access when prompted. Sing the notes shown on the musical staff to control your character.</p>
-              </div>
-              
-              <div className="bg-[#E6F4FF] p-4 rounded-2xl border-2 border-[#2E9AFF]">
-                <h4 className="font-bold text-lg mb-2 text-[#1E1B4B]">🎵 Hit the Right Notes</h4>
-                <p>Each obstacle requires a specific note. Match your pitch to the target note to pass platforms or open gates.</p>
-              </div>
-              
-              <div className="bg-[#E6F4FF] p-4 rounded-2xl border-2 border-[#2E9AFF]">
-                <h4 className="font-bold text-lg mb-2 text-[#1E1B4B]">🎯 Progressive Difficulty</h4>
-                <p>As you advance through levels, the notes get higher and trickier. Practice your vocal range!</p>
-              </div>
-              
-              <div className="bg-[#FFB020]/20 p-4 rounded-2xl border-2 border-[#FFB020]">
-                <h4 className="font-bold text-lg mb-2 text-[#1E1B4B]">💡 Tips</h4>
-                <ul className="list-disc list-inside space-y-1">
-                  <li>Watch the pitch visualizer to see your current note</li>
-                  <li>The musical staff shows which notes you need to hit</li>
-                  <li>Green feedback means you're on target!</li>
-                  <li>Take your time and warm up your voice before starting</li>
-                </ul>
+            <DialogDescription asChild>
+              <div className="text-[#1E1B4B] text-base space-y-4">
+                <div className="bg-[#E6F4FF] p-4 rounded-2xl border-2 border-[#2E9AFF]">
+                  <h4 className="font-bold text-lg mb-2 text-[#1E1B4B]">🎤 Use Your Voice</h4>
+                  <p>Allow microphone access when prompted. Sing the notes shown on the musical staff to control your character.</p>
+                </div>
+                
+                <div className="bg-[#E6F4FF] p-4 rounded-2xl border-2 border-[#2E9AFF]">
+                  <h4 className="font-bold text-lg mb-2 text-[#1E1B4B]">🎵 Hit the Right Notes</h4>
+                  <p>Each obstacle requires a specific note. Match your pitch to the target note to pass platforms or open gates.</p>
+                </div>
+                
+                <div className="bg-[#E6F4FF] p-4 rounded-2xl border-2 border-[#2E9AFF]">
+                  <h4 className="font-bold text-lg mb-2 text-[#1E1B4B]">🎯 Progressive Difficulty</h4>
+                  <p>As you advance through levels, the notes get higher and trickier. Practice your vocal range!</p>
+                </div>
+                
+                <div className="bg-[#FFB020]/20 p-4 rounded-2xl border-2 border-[#FFB020]">
+                  <h4 className="font-bold text-lg mb-2 text-[#1E1B4B]">💡 Tips</h4>
+                  <ul className="list-disc list-inside space-y-1">
+                    <li>Watch the pitch visualizer to see your current note</li>
+                    <li>The musical staff shows which notes you need to hit</li>
+                    <li>Green feedback means you're on target!</li>
+                    <li>Take your time and warm up your voice before starting</li>
+                  </ul>
+                </div>
               </div>
             </DialogDescription>
           </DialogHeader>
